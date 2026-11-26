@@ -1,0 +1,9 @@
+[project]
+name = "deepagents-repro"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "deepagents>=0.7.42",
+    "langsmith>=0.16.2",
+    "python-dotenv>=1.2.4",
+]
